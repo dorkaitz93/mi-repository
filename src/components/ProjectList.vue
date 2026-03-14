@@ -4,20 +4,34 @@ import type { Project } from '../interfaces/Project';
 
 const projects: Project[] = [
   {
-    title: 'Rascacielos con IA',
-    description: 'Aplicación que utiliza modelos de lenguaje para analizar y clasificar estructuras arquitectónicas.',
-    tags: ['PHP', 'OpenAI', 'Vue 3', 'Tailwind'],
-    isAI: true,
-    image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1000&auto=format&fit=crop', // Imagen temporal de un rascacielos
-    githubLink: '#'
+    title: 'E-commerce Full-Stack PHP',
+    description: 'Sistema de tienda online desarrollado con PHP Orientado a Objetos (POO). Incluye gestión de base de datos MySQL, panel de administración para inventario y sistema de sesiones seguro.',
+    tags: ['PHP', 'MySQL', 'POO', 'MVC'],
+    image: 'https://images.unsplash.com/photo-1472851294608-062f824d29cc?q=80&w=1000&auto=format&fit=crop',
+    githubLink: 'https://github.com/dorkaitz93/php-tienda'
   },
   {
-    title: 'E-commerce Laravel',
-    description: 'Sistema de gestión de inventario y ventas con panel de administración completo.',
-    tags: ['Laravel', 'MySQL', 'Blade'],
-    image: 'https://images.unsplash.com/photo-1557821552-17105176677c?q=80&w=1000&auto=format&fit=crop', // Imagen temporal de e-commerce
-    githubLink: '#'
-  }
+    title: 'Asistente Chatbot Inteligente',
+    description: 'Desarrollo de un chatbot enfocado en la lógica de servidor utilizando PHP y cURL para la integración de servicios externos. Prioriza la funcionalidad y el procesamiento de datos.',
+    tags: ['PHP', 'cURL', 'API REST', 'Backend'],
+    isAI: true,
+    image: 'https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=1000&auto=format&fit=crop',
+    githubLink: 'https://github.com/dorkaitz93/daw24doca-aa-01-04'
+  },
+  {
+    title: 'Pokédex Interactiva',
+    description: 'Aplicación frontend para la gestión de datos dinámicos consumiendo la PokéAPI. Implementación de llamadas fetch asíncronas y renderizado dinámico de imágenes y contenido JSON.',
+    tags: ['JavaScript', 'Fetch API', 'JSON', 'CSS'],
+    image: 'https://images.unsplash.com/photo-1613771404721-1f92d799e49f?q=80&w=1000&auto=format&fit=crop',
+    githubLink: 'https://github.com/dorkaitz93/pokedex-favoritos'
+  },
+  {
+  title: 'API REST Albisteak',
+  description: 'Backend profesional desarrollado con Laravel para la gestión de noticias. Implementa validación de datos mediante Form Requests, arquitectura MVC y un sistema robusto de migraciones para la base de datos.',
+  tags: ['Laravel', 'PHP', 'API REST', 'MySQL'],
+  image: 'https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80', 
+  githubLink: 'https://github.com/dorkaitz93/Api-Albisteak-Laravel'
+  },
 ];
 </script>
 

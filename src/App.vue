@@ -3,6 +3,7 @@ import MyNavbar from '@/components/MyNavbar.vue';
 import HeroPresentation from '@/components/HeroPresentation.vue';
 import TechStack from '@/components/TechStack.vue';
 import ProjectList from '@/components/ProjectList.vue';
+import MyFooter from './components/MyFooter.vue';
 </script>
 
 <template>
@@ -12,6 +13,7 @@ import ProjectList from '@/components/ProjectList.vue';
       <HeroPresentation />
       <TechStack />
       <ProjectList />
+      <MyFooter />
     </main>
   </div>
 </template>

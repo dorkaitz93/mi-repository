@@ -27,11 +27,13 @@ const navLinks = [
       </div>
 
       <div class="hidden md:flex items-center gap-4">
-        <a href="https://github.com" target="_blank" class="p-2 hover:bg-slate-800 rounded-lg transition-colors text-slate-400 hover:text-white">
+        <a href="https://github.com/dorkaitz93" target="_blank" class="p-2 hover:bg-slate-800 rounded-lg transition-colors text-slate-400 hover:text-white">
           <Github :size="20" />
         </a>
-        <a href="#" class="bg-emerald-500 hover:bg-emerald-600 text-slate-950 px-4 py-2 rounded-xl text-sm font-bold transition-all">
-          CV
+        <a href="/dorkaitz_CV.pdf" 
+            target="_blank" 
+            class="bg-emerald-500 hover:bg-emerald-600 text-slate-950 px-4 py-2 rounded-xl text-sm font-bold transition-all">
+            CV
         </a>
       </div>
 
