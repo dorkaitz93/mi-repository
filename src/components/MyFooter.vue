@@ -40,7 +40,7 @@ const currentYear = new Date().getFullYear();
           </div>
           
           <div class="text-sm text-slate-500 font-mono">
-            Euskadi, País Vasco 🌍
+            Ondarroa-Euskadi, País Vasco 
           </div>
         </div>
       </div>
